@@ -34,6 +34,7 @@
     </extension>
     <languageCode>ru</languageCode>
   </languages>
+  <subsystems>Subsystem.конс_ПодключаемаяКонсольКода</subsystems>
   <subsystems>Subsystem.УИ_УниверсальныеИнструменты</subsystems>
   <commonPictures>CommonPicture.УИ_JSON</commonPictures>
   <commonPictures>CommonPicture.УИ_Null</commonPictures>
@@ -168,16 +169,26 @@
   <commonPictures>CommonPicture.УИ_ФиксированныйМассив</commonPictures>
   <commonPictures>CommonPicture.УИ_Число</commonPictures>
   <roles>Role.УИ_ПолныеПрава</roles>
+  <commonTemplates>CommonTemplate.конс_КонсольКода</commonTemplates>
   <commonTemplates>CommonTemplate.УИ_Ace</commonTemplates>
   <commonTemplates>CommonTemplate.УИ_AceColaborator</commonTemplates>
   <commonTemplates>CommonTemplate.УИ_ctool1cd</commonTemplates>
   <commonTemplates>CommonTemplate.УИ_MonacoEditor</commonTemplates>
+  <commonTemplates>CommonTemplate.УИ_MonacoEditor8324Плюс</commonTemplates>
   <commonTemplates>CommonTemplate.УИ_MonacoEditorWindows</commonTemplates>
   <commonTemplates>CommonTemplate.УИ_showdown</commonTemplates>
+  <commonTemplates>CommonTemplate.УИ_ВстроенныеФункцииВМ</commonTemplates>
+  <commonTemplates>CommonTemplate.УИ_Грамматика</commonTemplates>
   <commonTemplates>CommonTemplate.УИ_КомпонентаДляРаботыСБуферомОбмена</commonTemplates>
   <commonTemplates>CommonTemplate.УИ_КомпонентаПоискаСтрок</commonTemplates>
   <commonTemplates>CommonTemplate.УИ_КомпонентаРаботыСРегулярнымиВыражениямиRegEx</commonTemplates>
   <commonTemplates>CommonTemplate.УИ_КомпонентаРаботыСРегулярнымиВыражениямиRegExБраузеры</commonTemplates>
+  <commonTemplates>CommonTemplate.УИ_МетодыГлобальногоКонтекста</commonTemplates>
+  <commonTemplates>CommonTemplate.УИ_ОбработчикиОпКодовВМ</commonTemplates>
+  <commonTemplates>CommonTemplate.УИ_СловарьТиповEn</commonTemplates>
+  <commonTemplates>CommonTemplate.УИ_СловарьТиповRu</commonTemplates>
+  <commonTemplates>CommonTemplate.УИ_ТаблицаПереходовЛексера</commonTemplates>
+  <commonTemplates>CommonTemplate.УИ_ТаблицаПереходовПарсера</commonTemplates>
   <commonTemplates>CommonTemplate.УИ_ШаблонОбработки</commonTemplates>
   <commonModules>CommonModule.ДополнительныеОтчетыИОбработки</commonModules>
   <commonModules>CommonModule.ПодключаемыеКомандыПереопределяемый</commonModules>
@@ -187,14 +198,23 @@
   <commonModules>CommonModule.УИ_АлгоритмыКлиент</commonModules>
   <commonModules>CommonModule.УИ_АлгоритмыКлиентСервер</commonModules>
   <commonModules>CommonModule.УИ_АлгоритмыСервер</commonModules>
+  <commonModules>CommonModule.УИ_АСТ_ЛексерКлиентСервер</commonModules>
+  <commonModules>CommonModule.УИ_АСТ_ПарсерКлиентСервер</commonModules>
+  <commonModules>CommonModule.УИ_АСТ_ПостроительКлиентСервер</commonModules>
+  <commonModules>CommonModule.УИ_АСТ_ПрепроцессорКлиентСервер</commonModules>
   <commonModules>CommonModule.УИ_БуферОбменаКлиент</commonModules>
   <commonModules>CommonModule.УИ_БуферОбменаКомпонентаКлиент</commonModules>
   <commonModules>CommonModule.УИ_БуферОбменаПлатформаКлиент</commonModules>
+  <commonModules>CommonModule.УИ_ВМ_ВызовСервера</commonModules>
+  <commonModules>CommonModule.УИ_ВМ_КлиентСервер</commonModules>
+  <commonModules>CommonModule.УИ_ВМ_ОпКодыКлиентСервер</commonModules>
   <commonModules>CommonModule.УИ_ГенераторКода</commonModules>
   <commonModules>CommonModule.УИ_ДлительныеОперации</commonModules>
   <commonModules>CommonModule.УИ_ДлительныеОперацииВызовСервера</commonModules>
   <commonModules>CommonModule.УИ_ДлительныеОперацииГлобальный</commonModules>
   <commonModules>CommonModule.УИ_ДлительныеОперацииКлиент</commonModules>
+  <commonModules>CommonModule.УИ_КомпиляцияКлиентСервер</commonModules>
+  <commonModules>CommonModule.УИ_КомпиляцияСемантикаКлиентСервер</commonModules>
   <commonModules>CommonModule.УИ_КоннекторHTTP</commonModules>
   <commonModules>CommonModule.УИ_МетодыСовмеcтимостиПлатформы_8_3_18Клиент</commonModules>
   <commonModules>CommonModule.УИ_МетодыСовместимостиПлатформы_8_3_21КлиентСервер</commonModules>
@@ -212,8 +232,14 @@
   <commonModules>CommonModule.УИ_ОбщегоНазначенияСлужебныйКлиентСервер</commonModules>
   <commonModules>CommonModule.УИ_ПарсерXML</commonModules>
   <commonModules>CommonModule.УИ_ПарсерСправки</commonModules>
+  <commonModules>CommonModule.УИ_ПодключаемаяКонсольВызовСервера</commonModules>
+  <commonModules>CommonModule.УИ_ПодключаемаяКонсольКлиент</commonModules>
+  <commonModules>CommonModule.УИ_ПодключаемаяКонсольКлиентСервер</commonModules>
+  <commonModules>CommonModule.УИ_ПодключаемаяКонсольПовтИсп</commonModules>
+  <commonModules>CommonModule.УИ_ПодключаемаяКонсольСервер</commonModules>
   <commonModules>CommonModule.УИ_Пользователи</commonModules>
   <commonModules>CommonModule.УИ_ПользователиИСеансы</commonModules>
+  <commonModules>CommonModule.УИ_ПросмотрЗначенийКлиентСервер</commonModules>
   <commonModules>CommonModule.УИ_РаботаСCURLКлиентСервер</commonModules>
   <commonModules>CommonModule.УИ_РаботаСКодом</commonModules>
   <commonModules>CommonModule.УИ_РаботаСКоманднойСтрокойКлиентСервер</commonModules>
@@ -227,12 +253,16 @@
   <commonModules>CommonModule.УИ_РедакторКодаСервер</commonModules>
   <commonModules>CommonModule.УИ_РедакторКонстант</commonModules>
   <commonModules>CommonModule.УИ_СервисныеФункции</commonModules>
+  <commonModules>CommonModule.УИ_СистемаТиповКлиентСервер</commonModules>
   <commonModules>CommonModule.УИ_СтроковыеФункцииКлиентСервер</commonModules>
+  <commonModules>CommonModule.УИ_ТаблицыПереходовКлиентСервер</commonModules>
+  <commonModules>CommonModule.УИ_ТаблицыПереходовПовтИсп</commonModules>
   <commonModules>CommonModule.УИ_ТипыПлатформыКлиентСервер</commonModules>
   <commonModules>CommonModule.УИ_УправлениеКонфигураторомКлиент</commonModules>
   <httpServices>HTTPService.УИ_ПубликуемыеФункции</httpServices>
   <commonCommands>CommonCommand.УИ_НастройкиИнструментов</commonCommands>
   <commonCommands>CommonCommand.УИ_ОчиститьКэшИнструментовНаКлиенте</commonCommands>
+  <commonForms>CommonForm.конс_НастройкиПодключаемойКонсолиКода</commonForms>
   <commonForms>CommonForm.УИ_БлокировкаСеансов</commonForms>
   <commonForms>CommonForm.УИ_ГенераторПаролей</commonForms>
   <commonForms>CommonForm.УИ_ДлительнаяОперация</commonForms>
@@ -270,8 +300,10 @@
   <commonForms>CommonForm.УИ_ФормаХранилищаЗначения</commonForms>
   <catalogs>Catalog.ДополнительныеОтчетыИОбработки</catalogs>
   <catalogs>Catalog.УИ_Алгоритмы</catalogs>
+  <enums>Enum.конс_РежимПоказаПеременных</enums>
   <reports>Report.УИ_КоличествоОбъектовВБазе</reports>
   <reports>Report.УИ_КонсольОтчетов</reports>
+  <dataProcessors>DataProcessor.конс_ДемоКонсоль</dataProcessors>
   <dataProcessors>DataProcessor.УИ_Алгоритмы2</dataProcessors>
   <dataProcessors>DataProcessor.УИ_ВыгрузкаЗагрузкаДанныхXMLСФильтрами</dataProcessors>
   <dataProcessors>DataProcessor.УИ_ГрупповаяОбработкаСправочниковИДокументов</dataProcessors>

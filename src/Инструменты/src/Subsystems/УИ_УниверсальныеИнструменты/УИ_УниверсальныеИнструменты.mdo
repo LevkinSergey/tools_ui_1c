@@ -84,6 +84,8 @@
   <content>CommonForm.УИ_БлокировкаСеансов</content>
   <content>CommonForm.УИ_ФормаВариантаОтчета</content>
   <content>CommonForm.УИ_ФормаНастроекОтчета</content>
+  <content>DataProcessor.конс_ДемоКонсоль</content>
+  <content>CommonTemplate.УИ_MonacoEditor8324Плюс</content>
   <subsystems>УИ_Администрирование</subsystems>
   <subsystems>УИ_Обмен</subsystems>
   <subsystems>УИ_Отладка</subsystems>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="cdc3b84b-685b-4b8e-8b33-7eb9c592f12b">
+  <name>конс_ПодключаемаяКонсольКода</name>
+  <synonym>
+    <key>ru</key>
+    <value>Конс подключаемая консоль кода</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>CommonForm.конс_НастройкиПодключаемойКонсолиКода</content>
+  <content>DataProcessor.конс_ДемоКонсоль</content>
+  <content>CommonModule.УИ_АСТ_ЛексерКлиентСервер</content>
+  <content>CommonModule.УИ_АСТ_ПарсерКлиентСервер</content>
+  <content>CommonModule.УИ_АСТ_ПостроительКлиентСервер</content>
+  <content>CommonModule.УИ_АСТ_ПрепроцессорКлиентСервер</content>
+  <content>CommonModule.УИ_ВМ_ОпКодыКлиентСервер</content>
+  <content>CommonModule.УИ_ПодключаемаяКонсольВызовСервера</content>
+  <content>CommonModule.УИ_ПодключаемаяКонсольКлиент</content>
+  <content>CommonModule.УИ_ПодключаемаяКонсольКлиентСервер</content>
+  <content>CommonModule.УИ_ПодключаемаяКонсольПовтИсп</content>
+  <content>CommonModule.УИ_ПодключаемаяКонсольСервер</content>
+  <content>CommonModule.УИ_ПросмотрЗначенийКлиентСервер</content>
+  <content>CommonModule.УИ_СистемаТиповКлиентСервер</content>
+  <content>CommonModule.УИ_ТаблицыПереходовКлиентСервер</content>
+  <content>CommonModule.УИ_ТаблицыПереходовПовтИсп</content>
+  <content>CommonModule.УИ_ВМ_ВызовСервера</content>
+  <content>CommonModule.УИ_ВМ_КлиентСервер</content>
+  <content>CommonModule.УИ_КомпиляцияКлиентСервер</content>
+  <content>CommonModule.УИ_КомпиляцияСемантикаКлиентСервер</content>
+  <content>CommonTemplate.УИ_ВстроенныеФункцииВМ</content>
+  <content>CommonTemplate.УИ_Грамматика</content>
+  <content>CommonTemplate.конс_КонсольКода</content>
+  <content>CommonTemplate.УИ_МетодыГлобальногоКонтекста</content>
+  <content>CommonTemplate.УИ_ОбработчикиОпКодовВМ</content>
+  <content>CommonTemplate.УИ_СловарьТиповEn</content>
+  <content>CommonTemplate.УИ_СловарьТиповRu</content>
+  <content>CommonTemplate.УИ_ТаблицаПереходовЛексера</content>
+  <content>CommonTemplate.УИ_ТаблицаПереходовПарсера</content>
+</mdclass:Subsystem>

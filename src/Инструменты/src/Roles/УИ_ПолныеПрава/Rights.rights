@@ -261,6 +261,17 @@
 		</right>
 	</object>
 	<object>
+		<name>DataProcessor.конс_ДемоКонсоль</name>
+		<right>
+			<name>Use</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>DataProcessor.УИ_КонсольЗаданий.Command.КонсольЗаданий</name>
 		<right>
 			<name>View</name>
@@ -955,6 +966,13 @@
 	</object>
 	<object>
 		<name>DataProcessor.УИ_КонструкторПредставленийЗарплатаКадры.Command.КонструкторПредставлениеЗарплатаИКадры</name>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Subsystem.конс_ПодключаемаяКонсольКода</name>
 		<right>
 			<name>View</name>
 			<value>true</value>

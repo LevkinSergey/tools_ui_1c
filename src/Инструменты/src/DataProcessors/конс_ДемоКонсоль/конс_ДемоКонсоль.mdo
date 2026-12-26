@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="279f9a06-09dd-4337-b0af-4c8f939c4cf3">
+  <producedTypes>
+    <objectType typeId="421ee58e-6385-4a6d-bea5-c78530acd816" valueTypeId="c5b59798-34c3-4eb5-bbc8-e2b4a9480e41"/>
+    <managerType typeId="059a4826-5b7c-449a-be09-820e91dd9399" valueTypeId="7a4723b6-ff0e-481c-99a8-8cac63f2ff0b"/>
+  </producedTypes>
+  <name>конс_ДемоКонсоль</name>
+  <synonym>
+    <key>ru</key>
+    <value>Демо консоль</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>DataProcessor.конс_ДемоКонсоль.Form.Форма</defaultForm>
+  <forms uuid="f83c9a69-ff45-4fe6-9e72-64f056cdbf2c">
+    <name>Форма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <templates uuid="d3a1b7e0-5c4f-4a82-9e6d-1f2b3c4d5e6f">
+    <name>ТестBSL</name>
+    <synonym>
+      <key>ru</key>
+      <value>Тест BSL</value>
+    </synonym>
+    <comment>Тестовый код BSL для проверки редактора</comment>
+    <templateType>TextDocument</templateType>
+  </templates>
+  <templates uuid="e4b2c8f1-6d5a-4b93-af7e-2a3b4c5d6e70">
+    <name>ТестBSLОтладчик</name>
+    <synonym>
+      <key>ru</key>
+      <value>Тест BSL отладчик</value>
+    </synonym>
+    <comment>Комплексный тестовый сценарий для проверки отладчика</comment>
+    <templateType>TextDocument</templateType>
+  </templates>
+  <templates uuid="f5c3d9e2-7a6b-4c84-b08f-3d4e5f6a7b8c">
+    <name>ТестJSON</name>
+    <synonym>
+      <key>ru</key>
+      <value>Тест JSON</value>
+    </synonym>
+    <comment>Тестовый JSON-документ для проверки редактора</comment>
+    <templateType>TextDocument</templateType>
+  </templates>
+  <templates uuid="a6d4e0f3-8b7c-4d95-c19a-4e5f6a7b8c9d">
+    <name>ТестYAML</name>
+    <synonym>
+      <key>ru</key>
+      <value>Тест YAML</value>
+    </synonym>
+    <comment>Тестовый YAML-документ для проверки редактора</comment>
+    <templateType>TextDocument</templateType>
+  </templates>
+  <templates uuid="b7e5f1a4-9c8d-4ea6-d2ab-5f6a7b8c9d0e">
+    <name>ТестЗапрос</name>
+    <synonym>
+      <key>ru</key>
+      <value>Тест запрос</value>
+    </synonym>
+    <comment>Тестовый запрос 1С для проверки редактора</comment>
+    <templateType>TextDocument</templateType>
+  </templates>
+  <templates uuid="c8f6a2b5-ad9e-4fb7-e3bc-6a7b8c9d0e1f">
+    <name>ТестXML</name>
+    <synonym>
+      <key>ru</key>
+      <value>Тест XML</value>
+    </synonym>
+    <comment>Тестовый XML-документ для проверки редактора</comment>
+    <templateType>TextDocument</templateType>
+  </templates>
+  <templates uuid="d9a7b3c6-be0f-4ac8-f4cd-7b8c9d0e1f2a">
+    <name>ТестСКД</name>
+    <synonym>
+      <key>ru</key>
+      <value>Тест СКД</value>
+    </synonym>
+    <comment>Тестовый запрос СКД для проверки редактора</comment>
+    <templateType>TextDocument</templateType>
+  </templates>
+  <templates uuid="a7e3c1d9-8b2f-4e5a-b6d0-3f1c9a8e7d2b">
+    <name>ТестСхемы</name>
+    <synonym>
+      <key>ru</key>
+      <value>Тест схемы</value>
+    </synonym>
+    <comment>Тестовый код BSL для проверки автодополнения по JSON Schema / OpenAPI</comment>
+    <templateType>TextDocument</templateType>
+  </templates>
+</mdclass:DataProcessor>
